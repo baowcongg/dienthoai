@@ -1,0 +1,730 @@
+2026-11-29T20:37:46Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-29T20:37:46Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-29T20:37:50Z INF +--------------------------------------------------------------------------------------------+
+2026-11-29T20:37:50Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-29T20:37:50Z INF |  https://guardian-comics-employer-wiring.trycloudflare.com                                 |
+2026-11-29T20:37:50Z INF +--------------------------------------------------------------------------------------------+
+2026-11-29T20:37:50Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-29T20:37:50Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-29T20:37:50Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-29T20:37:50Z INF Settings: map[ha-connections:1 no-autoupdate:true url:http://127.0.0.1:8100]
+2026-11-29T20:37:50Z INF cloudflared will not automatically update on Windows systems.
+2026-11-29T20:37:50Z INF Generated Connector ID: 9d17e001-43e9-4b96-8b6b-f224e61ee682
+2026-11-29T20:37:50Z INF Initial protocol quic
+2026-11-29T20:37:50Z INF ICMP proxy will use 172.16.1.37 as source for IPv4
+2026-11-29T20:37:50Z INF ICMP proxy will use fdfd::1a19:3617 in zone Radmin VPN as source for IPv6
+2026-11-29T20:37:51Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-29T20:37:51Z INF ICMP proxy will use 172.16.1.37 as source for IPv4
+2026-11-29T20:37:51Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.13
+2026-11-29T20:37:51Z INF ICMP proxy will use fdfd::1a19:3617 in zone Radmin VPN as source for IPv6
+2026-11-29T20:37:51Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-29T20:37:51Z INF +-------------------------------------------------------------------------------------+
+2026-11-29T20:37:51Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-29T20:37:51Z INF +-------------------------------------------------------------------------------------+
+2026-11-29T20:37:51Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-29T20:37:51Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-29T20:37:51Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-29T20:37:51Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-29T20:37:51Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-29T20:37:51Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-29T20:37:51Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-29T20:37:51Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-29T20:37:51Z INF |                                                                                     |
+2026-11-29T20:37:51Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-29T20:37:51Z INF +-------------------------------------------------------------------------------------+
+2026-11-29T20:37:51Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=78a0b9af-75ea-4e7a-826f-d3e23b34acbf status=pass target=region1.v2.argotunnel.com
+2026-11-29T20:37:51Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=78a0b9af-75ea-4e7a-826f-d3e23b34acbf status=pass target=region2.v2.argotunnel.com
+2026-11-29T20:37:51Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=78a0b9af-75ea-4e7a-826f-d3e23b34acbf status=pass target=region1.v2.argotunnel.com
+2026-11-29T20:37:51Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=78a0b9af-75ea-4e7a-826f-d3e23b34acbf status=pass target=region2.v2.argotunnel.com
+2026-11-29T20:37:51Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=78a0b9af-75ea-4e7a-826f-d3e23b34acbf status=pass target=region1.v2.argotunnel.com
+2026-11-29T20:37:51Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=78a0b9af-75ea-4e7a-826f-d3e23b34acbf status=pass target=region2.v2.argotunnel.com
+2026-11-29T20:37:51Z INF precheck component="Cloudflare API" details="API is reachable" run_id=78a0b9af-75ea-4e7a-826f-d3e23b34acbf status=pass target=api.cloudflare.com:443
+2026-11-29T20:37:51Z INF precheck complete hard_fail=false run_id=78a0b9af-75ea-4e7a-826f-d3e23b34acbf suggested_protocol=quic
+2026-11-29T20:37:51Z INF Registered tunnel connection connIndex=0 connection=be636878-d6c7-41b6-b144-7912be426859 event=0 ip=198.41.200.13 location=hkg08 protocol=quic
+2026-11-29T20:46:55Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.13
+2026-11-29T20:46:55Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.13
+2026-11-29T20:46:55Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.107
+2026-11-29T20:46:57Z INF Registered tunnel connection connIndex=0 connection=e081626d-a094-413d-acf1-43fc16314561 event=0 ip=198.41.192.107 location=hkg09 protocol=quic
+2026-11-29T20:53:18Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-11-29T20:53:19Z ERR Serve tunnel error error="datagram manager error: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.107
+2026-11-29T20:53:19Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.107
+2026-11-29T20:53:20Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T20:53:20Z INF Registered tunnel connection connIndex=0 connection=b0711e90-0b3f-4c13-937d-c3ca08597530 event=0 ip=198.41.200.53 location=hkg10 protocol=quic
+2026-11-29T21:10:21Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:61084->198.41.200.53:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:10:21Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:10:22Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:10:23Z INF Registered tunnel connection connIndex=0 connection=9c0ef5d8-f630-4dfb-9d04-ec7fd678edf4 event=0 ip=198.41.200.53 location=hkg10 protocol=quic
+2026-11-29T21:10:26Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-11-29T21:30:55Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:61084->198.41.200.53:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:30:56Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:30:57Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:30:58Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:30:58Z INF Retrying connection in up to 4s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:00Z INF Retrying connection in up to 8s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:01Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-11-29T21:31:03Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:04Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:04Z INF Retrying connection in up to 16s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:06Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:07Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:07Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:22Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:22Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:22Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:32Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:32Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:32Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:39Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:31:39Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:10Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:10Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:10Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:16Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:16Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:16Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:40Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:40Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:44Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:44Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:32:44Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:10Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:10Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:10Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:17Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:17Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:17Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:25Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:25Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:25Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:46Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:46Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:33:46Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:13Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:13Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:13Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:33Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:33Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:33Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:39Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:39Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:39Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:53Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:54Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:34:54Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:04Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:05Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:05Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:09Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:09Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:09Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:27Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:27Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:27Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:34Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:34Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:34Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:45Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:45Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:45Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:48Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:48Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:48Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:51Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:35:51Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:15Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:15Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:15Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:45Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:45Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:45Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:56Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:57Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:57Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:58Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:58Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:36:58Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:37:04Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:37:04Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:37:04Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:37:19Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:37:20Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:37:20Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:45:59Z ERR Failed to refresh feature selector error="lookup cfd-features.argotunnel.com: dnsquery: This operation returned because the timeout period expired."
+2026-11-29T21:45:59Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:46:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:46:01Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:46:04Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-11-29T21:46:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:46:29Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:46:29Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:46:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:46:54Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:46:54Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:47:08Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:47:08Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:47:08Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:47:34Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:47:34Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:47:34Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:47:41Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:47:42Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:47:42Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:48:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:48:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:48:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:48:09Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:48:09Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:48:09Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:48:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:48:36Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:48:36Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:49:07Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:49:07Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:49:07Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:49:28Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:49:28Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:49:28Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:49:32Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:49:32Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:49:32Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:02Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:03Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:03Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:03Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:03Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:03Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:29Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:29Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:42Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:50:42Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:09Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:10Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:10Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:21Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:22Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:22Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:29Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:29Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:33Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:33Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:33Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:39Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:39Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:39Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:51Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:51Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:51Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:54Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:51:54Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:31Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:31Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:31Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:43Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:43Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:56Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:56Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:52:56Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:17Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:17Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:17Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:24Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:24Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:24Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:53Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:53Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:53Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:54Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:53:54Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:54:22Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:54:22Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:54:22Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:54:45Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:54:45Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:54:45Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:55:07Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:55:07Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:55:07Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:55:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:55:29Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:55:29Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:55:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:55:38Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:55:38Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:09Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:09Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:09Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:11Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:12Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:12Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:30Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:30Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:36Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:36Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:45Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:46Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:46Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:58Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:58Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:56:58Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:57:21Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:57:21Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:57:21Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:57:37Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:57:37Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:57:37Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:57:53Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:57:54Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:57:54Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:58:17Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:58:17Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:58:17Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:58:47Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:58:47Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:58:47Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:59:15Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:59:15Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:59:15Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:59:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:59:36Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T21:59:36Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:04Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:05Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:05Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:28Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:28Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:28Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:41Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:41Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:41Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:57Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:57Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:00:57Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:01:15Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:01:15Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:01:15Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:01:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:01:38Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:01:38Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:02:04Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:02:04Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:02:04Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:02:34Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:02:34Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:02:34Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:02:51Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:02:51Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:02:51Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:08:16Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:08:18Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:08:18Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:08:21Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-11-29T22:08:48Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:08:49Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:08:49Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:09:14Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:09:14Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:09:14Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:09:37Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:09:37Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:09:37Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:01Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:01Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:13Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:13Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:13Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:43Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:43Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:43Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:48Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:49Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:49Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:49Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:49Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:49Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:58Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:58Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:10:58Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:03Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:03Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:03Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:23Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:23Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:23Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:24Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:24Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:24Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:24Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:24Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:24Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:48Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:48Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:48Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:50Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:50Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:54Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:11:54Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:19Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:19Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:19Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:44Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:44Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:44Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:45Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:45Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:45Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:57Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:57Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:12:58Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:13:08Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:13:09Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:13:09Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:13:35Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:13:35Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:13:35Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:13:57Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:13:57Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:13:57Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:14:26Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:14:26Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:14:26Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:14:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:14:40Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:14:40Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:02Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:02Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:02Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:18Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:18Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:18Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:29Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:29Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:59Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:59Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:15:59Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:11Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:11Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:11Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:14Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:14Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:14Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:23Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:23Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:23Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:31Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:31Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:16:31Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:01Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:03Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:03Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:06Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-11-29T22:25:10Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:10Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:10Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:22Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:22Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:22Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:24Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:25Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:25Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:55Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:55Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:25:55Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:07Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:07Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:07Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:22Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:22Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:22Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:31Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:31Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:31Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:32Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:33Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:33Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:50Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:26:50Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:27:19Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:27:20Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:27:20Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:27:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:27:38Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:27:38Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:05Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:05Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:05Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:07Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:07Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:07Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:18Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:18Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:18Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:37Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:37Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:37Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:56Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:56Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:28:56Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:29:26Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:29:26Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:29:26Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:29:47Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:29:47Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:29:47Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:10Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:10Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:10Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:25Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:25Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:25Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:44Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:44Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:44Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:49Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:49Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:30:49Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:31:13Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:31:14Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:31:14Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:31:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:31:40Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:31:40Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:31:56Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:31:56Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:31:56Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:15Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:16Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:16Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:38Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:38Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:41Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:41Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:41Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:47Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:48Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:32:48Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:33:11Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:33:11Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:33:11Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:33:32Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:33:32Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:33:32Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:33:56Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:33:56Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:33:56Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:34:25Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:34:25Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:34:25Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:34:27Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:34:28Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:34:28Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:34:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:34:54Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:34:54Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:12Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:12Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:12Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:27Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:28Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:28Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:41Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:41Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:41Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:50Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:35:50Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:36:16Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:36:17Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:36:17Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:36:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:36:43Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:36:43Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:36:45Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:36:45Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:36:45Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:37:11Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:37:11Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:37:11Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:37:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:37:38Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:37:38Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:37:49Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:37:49Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:37:49Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:38:21Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:38:21Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:38:21Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:38:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:38:38Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:38:38Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:38:55Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:38:55Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:38:55Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:39:13Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:39:13Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:39:13Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:39:27Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:39:27Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:39:27Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:39:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:39:50Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:39:50Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:40:16Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:40:16Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:40:16Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:40:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:40:38Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:40:38Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:41:07Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:41:08Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:41:08Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:41:27Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:41:27Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:41:27Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:41:30Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:41:30Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:41:30Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:41:59Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:42:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:42:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:42:14Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:42:14Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:42:14Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:42:45Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:42:46Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:42:46Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:42:55Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:42:55Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:42:55Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:15Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:16Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:16Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:28Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:28Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:28Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:41Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:41Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:41Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:42Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:43:42Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:21Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:21Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:21Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:23Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:23Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:23Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:46Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:46Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:46Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:57Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:57Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:44:57Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:45:22Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:45:23Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:45:23Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:45:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:45:51Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:45:51Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:20Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:21Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:21Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:26Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:26Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:26Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:42Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:42Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:52Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:52Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:46:52Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:47:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:47:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:47:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:47:15Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:47:15Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:47:15Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:47:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:47:36Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:47:36Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:48:03Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:48:04Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:48:04Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:48:31Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:48:31Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:48:31Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:54:01Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:54:01Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:61084->198.41.200.53:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:54:01Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.53
+2026-11-29T22:54:02Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:54:02Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:54:02Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:54:06Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-11-29T22:54:24Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:54:25Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:54:25Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:54:46Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:54:47Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:54:47Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:54:53Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:54:53Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:54:53Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:55:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:55:01Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:55:01Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:55:25Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:55:26Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:55:26Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:55:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:55:36Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:55:36Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:56:06Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:56:06Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:56:06Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:56:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:56:36Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:56:36Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:56:43Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:56:43Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:56:43Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:57:10Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:57:10Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:57:10Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:57:23Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:57:23Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:57:23Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:57:28Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:57:28Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:57:28Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:58:31Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:58:31Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:61084->198.41.192.167:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:58:31Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.167
+2026-11-29T22:58:53Z INF Initiating graceful shutdown due to signal terminated ...
+2026-11-29T22:58:53Z ERR Connection terminated connIndex=0
+2026-11-29T22:58:53Z ERR no more connections active and exiting
+2026-11-29T22:58:53Z INF Tunnel server stopped
+2026-11-29T22:58:53Z INF Metrics server stopped

@@ -1,0 +1,21 @@
+INFO:     127.0.0.1:59000 - "GET /api/v1/health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58949 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56880 - "GET /api/products?in_stock_only=false&limit=10&featured_only=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60209 - "GET /api/products?in_stock_only=false&limit=20&featured_only=true&brand=Apple HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55357 - "GET /api/products?in_stock_only=false&limit=10&featured_only=true&brand=OPPO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55356 - "GET /api/products?in_stock_only=false&limit=10&featured_only=true&brand=Samsung HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56774 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53634 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56140 - "GET /api/products?in_stock_only=false&limit=10&featured_only=true&brand=Samsung HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56225 - "GET /api/products?in_stock_only=false&limit=20&featured_only=true&brand=Apple HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56224 - "GET /api/products?in_stock_only=false&limit=10&featured_only=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56141 - "GET /api/products?in_stock_only=false&limit=10&featured_only=true&brand=OPPO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62255 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:59796 - "GET /api/products?in_stock_only=false&limit=10&featured_only=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62296 - "GET /api/products?in_stock_only=false&limit=10&featured_only=true&brand=OPPO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62294 - "GET /api/products?in_stock_only=false&limit=20&featured_only=true&brand=Apple HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62295 - "GET /api/products?in_stock_only=false&limit=10&featured_only=true&brand=Samsung HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64690 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57563 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59717 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64933 - "POST /api/chat HTTP/1.1" 200 OK

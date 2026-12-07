@@ -1,0 +1,16 @@
+# Render Blueprint: New > Blueprint > pick this repo. Fill the two secrets in the dashboard when asked.
+services:
+  - type: web
+    name: smartphone-shop
+    runtime: docker
+    plan: starter # a persistent disk needs a paid plan; the free plan loses the SQLite file on every restart
+    healthCheckPath: /api/health
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: LEADS_ADMIN_PASSWORD
+        sync: false
